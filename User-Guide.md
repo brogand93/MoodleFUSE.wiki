@@ -73,7 +73,7 @@ You can configure a profile of your choice with the optional -p or --profile fla
 $ moodlefuse-configure -p exampleprofile
 ```
 
-If you don't specify a profile, ec2stack-configure will default to the 'initial' profile.
+If you don't specify a profile, moodlefuse-configure will default to the 'initial' profile.
 
 
 Launching moodlefuse-configure will prompt you for various configuration options.
