@@ -141,7 +141,7 @@ $ moodlefuse -p exampleprofile
 
 Now that MoodleFUSE is running we can begin to navigate through the mounted Moodle filesystem and view / modify Moodle resources locally. The FUSE filesystem will mount to the folder you selected earlier in the configuration process, the default folder would be `~/moodle`
 
-Using a terminal for testing we can enter the mounted filesystem with `cd` and perform regular filesystem operations on the filesystem such as `ls`, `ls -al`, `cd` and tab to auto-complete.
+Using a terminal for testing we can enter the mounted filesystem with `cd` and perform regular filesystem operations on the filesystem such as `ls`, `ls -al`, 'cat', 'mv', `cd` and tab to auto-complete commands.
 
 An example session is outlined below:
 
