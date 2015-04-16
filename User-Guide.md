@@ -76,16 +76,50 @@ $ moodlefuse-configure -p exampleprofile
 If you don't specify a profile, moodlefuse-configure will default to the 'initial' profile.
 
 
-Launching moodlefuse-configure will prompt you for various configuration options.
+Launching moodlefuse-configure will prompt you for various configuration options described below.
 
-.
-.
-.
-.
-.
-.
-.
+```
+Moodle server address [http://www.moodle.com]:
+```
 
+The server address for the Moodle implementation that you wish to use.
+
+```
+Moodle index address [http://www.moodle.com]:
+```
+
+The index address for the Moodle implementation that you wish to use. This is the URL for the page that shows up after you correctly enter your login details into Moodle.
+
+```
+Local Moodle folder name [moodle]:
+```
+
+The local folder where you wish to mount the virtual Moodle filesystem. This will be created inside the user's home folder. 
+
+```
+Moodle Username []:
+```
+
+The username you wish to use to log into the Moodle site you specified earlier in the configuration process. 
+
+```
+Moodle Password []:
+```
+
+The password you wish to use to log into the Moodle site you specified earlier in the configuration process. 
+
+2.4 Editing the Configuration
+-----------------------------
+
+Rerunning the configurer module with the same profile will use the previously read in config values as the default values and allow you to change whichever one you wish to update without changing all the values.
+
+```
+Moodle server address [http://192.168.56.103/moodle]: 
+Moodle index address [http://192.168.56.103/moodle]: 
+Local Moodle folder name [moodle]: new_mount_point
+Moodle Username [admin]: 
+Moodle Password [****************]:
+```
 
 2.5 Running
 -----------
@@ -101,6 +135,11 @@ You can launch moodlefuse using a configuration profile created earlier using th
 ```
 $ moodlefuse -p exampleprofile
 ```
+
+2.5 Using MoodleFUSE
+--------------------
+
+Now that MoodleFUSE is running we can begin to navigate through the mounted Moodle filesystem and view / modify Moodle resources locally. The FUSE filesystem will mount to the folder you selected earlier in the configuration process, the default folder would be `~/moodle`
 
 3 Developer Information
 =======================
